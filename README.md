@@ -34,3 +34,6 @@ Open an issue with your Blender version and the error and I will push it in the 
 
 ## License
 GPL-3.0 (see License)
+
+## Cloning Repository
+if you Clone this Repository please just give me credit for the original code
