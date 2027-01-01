@@ -8,7 +8,8 @@ Tested on Blender 4.5.2 LTS. This is a very early beta release (0.1) so there wi
 - Finger Control spreader and finger controllers
 - Eye Controller setup
 - rerun generation so you can add or remove what you don't or do need
-
+## Known Issues
+- Blender 5.x Doesn't Generate Drivers
 ## Install
 1. Download zip package from Releases
 2. open blender
