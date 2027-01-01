@@ -7,7 +7,7 @@ tagline = "Modular Rig Generator"
 maintainer = "CrimsonKoko"
 type = "add-on"
 
-blender_version_min = "4.2.0"
+blender_version_min = "4.5.2"
 
 license = [
   "SPDX:GPL-3.0-or-later",
